@@ -99,15 +99,14 @@
     background: $green;
   }
   &--contacts .header__inner {
-    width: min(calc(100% - 64px), 1523px);
-    height: 138px;
+    height: 128px;
   }
   &--contacts .header__link {
     font-family: Jost, "Trebuchet MS", Arial, sans-serif;
     font-size: 16px;
   }
   &--contacts .header__list {
-    gap: 40px;
+    gap: 52px;
   }
 }
 .logo {
@@ -210,6 +209,6 @@
     gap: 30px;
   }
   .header--contacts .header__inner {
-    grid-template-columns: 502px 1fr 200px;
+    grid-template-columns: 390px 1fr 200px;
   }
 }
