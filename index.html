@@ -1,0 +1,649 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Meals America provides healthy home-delivered meals for eligible adults."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=Miniver&display=swap"
+      rel="stylesheet"
+    />
+    <title>Home | Meals America</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <span class="header__logo"
+          ><img
+            class="logo"
+            src="assets/icons/logo.svg"
+            alt="Meals America — Free Meals For Eligible Adults"
+            width="48"
+            height="48"
+        /></span>
+        <nav class="header__nav" id="main-navigation">
+          <ul class="header__list">
+            <li><a class="header__link" href="#about-us">About Us</a></li>
+            <li class="header__dropdown">
+              <button class="header__link header__toggle" type="button">
+                How It Works
+                <img
+                  class="header__arrow"
+                  src="assets/icons/arrow.svg"
+                  alt=""
+                  width="48"
+                  height="48"
+                />
+              </button>
+              <ul class="header__submenu" id="how-menu">
+                <li><a href="#how-it-works">Our benefits</a></li>
+                <li><a href="#who-we-serve">Who We Serve?</a></li>
+                <li>
+                  <button
+                    type="button"
+                    class="header__submenu-button js-get-started"
+                  >
+                    Get Started
+                  </button>
+                </li>
+              </ul>
+            </li>
+            <li><a class="header__link" href="#menu">Menu</a></li>
+            <li><a class="header__link" href="contacts.html">Contact</a></li>
+          </ul>
+        </nav>
+        <button
+          type="button"
+          class="button button--primary header__cta js-get-started"
+        >
+          Get Started
+        </button>
+        <button class="header__burger" type="button">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="hero__visual">
+          <img
+            class="hero__image"
+            src="assets/images/hero.webp"
+            alt="Older couple enjoying a meal together"
+          />
+        </div>
+        <div class="container hero__inner">
+          <div class="hero__content">
+            <h1 class="hero__title" id="hero-title">
+              <strong>Free Meals delivered</strong><br />to your doorstep!
+            </h1>
+            <p class="hero__description">
+              We provide healthy, balanced meals<br class="text-break" />
+              delivered to your doorstep!
+            </p>
+            <div class="hero__actions">
+              <a class="button button--outline" href="#how-it-works"
+                >How It Works</a
+              ><button
+                type="button"
+                class="button button--primary js-get-started"
+              >
+                Get Started
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="audience container">
+        <article class="audience-card">
+          <img
+            class="audience-card__icon"
+            src="assets/icons/flag.svg"
+            alt=""
+            width="48"
+            height="48"
+          />
+          <div class="audience-card__content">
+            <h2>AAA &amp; State Governments</h2>
+            <p>
+              Information for leaders in<br class="audience-card__break" />
+              government or at Area Agencies<br class="audience-card__break" />
+              on Aging.
+            </p>
+          </div>
+        </article>
+        <article class="audience-card">
+          <img
+            class="audience-card__icon"
+            src="assets/icons/manager.svg"
+            alt=""
+            width="48"
+            height="48"
+          />
+          <div class="audience-card__content">
+            <h2>Case Managers</h2>
+            <p>
+              Information for case managers<br class="audience-card__break" />
+              who are looking for solutions for<br
+                class="audience-card__break"
+              />
+              their clients or members.
+            </p>
+          </div>
+        </article>
+        <article class="audience-card">
+          <img
+            class="audience-card__icon"
+            src="assets/icons/care.svg"
+            alt=""
+            width="48"
+            height="48"
+          />
+          <div class="audience-card__content">
+            <h2>Individuals &amp; Caregivers</h2>
+            <p>
+              For self-pay customers<br class="audience-card__break" />
+              managing a chronic disease,<br class="audience-card__break" />
+              living independently, or caring.
+            </p>
+          </div>
+        </article>
+      </section>
+      <section class="about-us container" id="about-us">
+        <div class="about-us__content">
+          <img class="about-us__herb" src="assets/images/herb.webp" alt="" />
+          <h2 class="section-title" id="about-title">About Us</h2>
+          <div class="about-us__description">
+            <p>
+              Meals America provides home-delivered meals to<br
+                class="text-break"
+              />
+              consumers across all 67 counties in Florida. We offer a<br
+                class="text-break"
+              />
+              wide variety of frozen, refrigerated, and shelf-stable<br
+                class="text-break"
+              />
+              meals including dinners, deli café, breakfasts, soups, and<br
+                class="text-break"
+              />
+              specialty weeks.
+            </p>
+            <p>
+              We also provide option for customers with dietary<br
+                class="text-break"
+              />
+              restrictions and have vegetarian, sodium-controlled, and<br
+                class="text-break"
+              />
+              gluten-free menus. We also provide emergency packs for<br
+                class="text-break"
+              />
+              emergency situations that contain shelf stable items only<br
+                class="text-break"
+              />
+              and do not require refrigeration or heating.
+            </p>
+          </div>
+          <a class="button button--outline button--small" href="#who-we-serve"
+            >Read more</a
+          >
+          <ul class="about-us__features">
+            <li>
+              <img
+                class="about-us__check"
+                src="assets/icons/check.svg"
+                alt=""
+                width="48"
+                height="48"
+              />Gluten free options
+            </li>
+            <li>
+              <img
+                class="about-us__check"
+                src="assets/icons/check.svg"
+                alt=""
+                width="48"
+                height="48"
+              />Vegetarian options
+            </li>
+            <li>
+              <img
+                class="about-us__check"
+                src="assets/icons/check.svg"
+                alt=""
+                width="48"
+                height="48"
+              />Exact calorie content
+            </li>
+            <li>
+              <img
+                class="about-us__check"
+                src="assets/icons/check.svg"
+                alt=""
+                width="48"
+                height="48"
+              />Adds strength and energy
+            </li>
+            <li>
+              <img
+                class="about-us__check"
+                src="assets/icons/check.svg"
+                alt=""
+                width="48"
+                height="48"
+              />Improves health
+            </li>
+          </ul>
+        </div>
+        <div class="about-us__visual">
+          <img class="about-us__leaf" src="assets/images/leaf.webp" alt="" />
+          <div class="about-us__orbit"></div>
+          <img
+            class="about-us__plate about-us__plate--main"
+            src="assets/images/plate-main.webp"
+            alt="Grilled chicken, grains and fresh salad"
+          />
+          <img
+            class="about-us__plate about-us__plate--first"
+            src="assets/images/plate-small.webp"
+            alt="Mixed vegetable salad"
+          />
+          <img
+            class="about-us__plate about-us__plate--second"
+            src="assets/images/plate-pasta.webp"
+            alt="Pasta with vegetables"
+          />
+          <img
+            class="about-us__plate about-us__plate--third"
+            src="assets/images/plate-chicken.webp"
+            alt="Chicken and rice meal"
+          />
+        </div>
+      </section>
+      <section class="why-choose-us container" id="how-it-works">
+        <div class="why-choose-us__visual">
+          <img
+            class="why-choose-us__greens"
+            src="assets/images/greens.webp"
+            alt=""
+          /><img
+            class="why-choose-us__photo why-choose-us__photo--first"
+            src="assets/images/benefits-salad.webp"
+            alt="Fresh salad and grains"
+          /><img
+            class="why-choose-us__photo why-choose-us__photo--second"
+            src="assets/images/benefits-bowl.webp"
+            alt="Freshly prepared meal in a bowl"
+          />
+        </div>
+        <div class="why-choose-us__content">
+          <p class="eyebrow">Our benefits</p>
+          <h2 class="section-title" id="benefits-title">Why choose us?</h2>
+          <p class="why-choose-us__description">
+            We are proud to provide a healthy and nutritious meal for<br
+              class="text-break"
+            />
+            those in need! We listen to your preferences and customize<br
+              class="text-break"
+            />
+            the weekly menu considering your requests! Your health is our<br
+              class="text-break"
+            />
+            priority!
+          </p>
+          <ul class="why-choose-us__list">
+            <li class="benefit-card">
+              <img
+                class="benefit-card__icon"
+                src="assets/icons/burger.svg"
+                alt=""
+                width="48"
+                height="48"
+              /><span>Delicious &amp; Healthy</span>
+            </li>
+            <li class="benefit-card">
+              <img
+                class="benefit-card__icon"
+                src="assets/icons/utensils.svg"
+                alt=""
+                width="48"
+                height="48"
+              /><span>Ready to heat</span>
+            </li>
+            <li class="benefit-card">
+              <img
+                class="benefit-card__icon"
+                src="assets/icons/truck.svg"
+                alt=""
+                width="48"
+                height="48"
+              /><span>Delivery</span>
+            </li>
+            <li class="benefit-card">
+              <img
+                class="benefit-card__icon"
+                src="assets/icons/taste.svg"
+                alt=""
+                width="48"
+                height="48"
+              /><span>Taste and preferences</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="nutrition" id="menu">
+        <img
+          class="nutrition__lettuce"
+          src="assets/images/lettuce.webp"
+          alt=""
+        />
+        <div class="container nutrition__inner">
+          <p class="eyebrow eyebrow--light">Nutrition plans</p>
+          <h2 class="section-title section-title--light" id="nutrition-title">
+            Choose Your Nutrition
+          </h2>
+          <div class="nutrition__panel">
+            <div class="nutrition__categories">
+              <button
+                class="nutrition__category nutrition__category--active"
+                type="button"
+              >
+                <img
+                  class="nutrition__icon"
+                  src="assets/icons/chef.svg"
+                  alt=""
+                  width="48"
+                  height="48"
+                /><span>Gourmet</span></button
+              ><button class="nutrition__category" type="button">
+                <img
+                  class="nutrition__icon"
+                  src="assets/icons/comfort.svg"
+                  alt=""
+                  width="48"
+                  height="48"
+                /><span>Comfort</span></button
+              ><button class="nutrition__category" type="button">
+                <img
+                  class="nutrition__icon"
+                  src="assets/icons/deli.svg"
+                  alt=""
+                  width="48"
+                  height="48"
+                /><span>Deli</span></button
+              ><button class="nutrition__category" type="button">
+                <img
+                  class="nutrition__icon"
+                  src="assets/icons/chef.svg"
+                  alt=""
+                  width="48"
+                  height="48"
+                /><span>International</span></button
+              ><button class="nutrition__category" type="button">
+                <img
+                  class="nutrition__icon"
+                  src="assets/icons/chef.svg"
+                  alt=""
+                  width="48"
+                  height="48"
+                /><span>Family</span></button
+              ><button class="nutrition__category" type="button">
+                <img
+                  class="nutrition__icon"
+                  src="assets/icons/chef.svg"
+                  alt=""
+                  width="48"
+                  height="48"
+                /><span>Homestyle</span>
+              </button>
+            </div>
+            <div class="nutrition__details">
+              <img
+                class="nutrition__image"
+                src="assets/images/nutrition-salad.webp"
+                alt="Vegetable salad on a dark table"
+              />
+              <div class="nutrition__content">
+                <h3>Meals includes:</h3>
+                <ul>
+                  <li>Loaf of Bread</li>
+                  <li>Sticks of Butter</li>
+                  <li>Quart of Juice</li>
+                  <li>Half Gallon of 2% Milk</li>
+                  <li>Box of Cereal or Oat Meal</li>
+                  <li>Package of Cheese Sticks or Cheese Slices</li>
+                  <li>Pack of Fruits Cups</li>
+                  <li>Complimentary Dessert</li>
+                </ul>
+                <div class="nutrition__actions">
+                  <a
+                    class="button button--outline"
+                    href="assets/menu.txt"
+                    download
+                    >Download Menu</a
+                  ><button
+                    type="button"
+                    class="button button--primary js-get-started"
+                  >
+                    Get Started
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="delivery">
+        <div class="container delivery__inner">
+          <div class="delivery__content">
+            <h2 id="delivery-title">
+              Schedule your first<br /><span class="delivery__accent"
+                >weekly</span
+              >
+              delivery
+            </h2>
+            <button type="button" class="button button--bright js-get-started">
+              Get Started
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="serve" id="who-we-serve">
+        <div class="container serve__inner">
+          <div class="serve__content">
+            <p class="eyebrow">Who We Serve?</p>
+            <h2 class="section-title" id="serve-title">Who We Serve?</h2>
+            <p class="serve__description">
+              We serve those in need for long-term meal assistance or anyone who
+              might be in need of a short-term plan while recovering from an
+              injury or illness, or who would simply enjoy healthy meals that
+              require minimal preparation time.
+            </p>
+            <div class="serve__contacts">
+              <div>
+                <img
+                  class="serve__icon"
+                  src="assets/icons/clock.svg"
+                  alt=""
+                  width="48"
+                  height="48"
+                /><span>Monday - Friday<br />9:00 AM - 5:00 PM</span>
+              </div>
+              <div>
+                <img
+                  class="serve__icon"
+                  src="assets/icons/phone-outgoing.svg"
+                  alt=""
+                  width="48"
+                  height="48"
+                /><a href="tel:+17866005909">(786) 600-59-09</a>
+              </div>
+            </div>
+            <a class="button button--outline button--small" href="contacts.html"
+              >Read more</a
+            >
+          </div>
+          <img
+            class="serve__van"
+            src="assets/images/delivery-van.webp"
+            alt="Meals America delivery van and courier"
+          />
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="footer__body">
+        <div class="container footer__inner">
+          <div class="footer__brand">
+            <img
+              class="logo"
+              src="assets/icons/logo.svg"
+              alt="Meals America — Free Meals For Eligible Adults"
+              width="48"
+              height="48"
+            />
+            <p>
+              All rights reserved MealsAmericaFL.com is based in the Florida
+              area and provides home-delivered meals to consumers across ALL
+              sixty seven counties in Florida.
+            </p>
+          </div>
+          <div class="footer__contact">
+            <h2 class="footer__heading">Contact info</h2>
+            <ul class="contact-list">
+              <li>
+                <img
+                  class="contact-list__icon"
+                  src="assets/icons/location.svg"
+                  alt=""
+                  width="48"
+                  height="48"
+                /><span>1733 Benbow Ct, Ste 3,<br />Apopka, FL, 32703</span>
+              </li>
+              <li>
+                <img
+                  class="contact-list__icon"
+                  src="assets/icons/phone.svg"
+                  alt=""
+                  width="48"
+                  height="48"
+                /><a href="tel:+17866005909">(786) 600-59-09</a>
+              </li>
+              <li>
+                <img
+                  class="contact-list__icon"
+                  src="assets/icons/mail.svg"
+                  alt=""
+                  width="48"
+                  height="48"
+                /><a href="mailto:Support@MealsAmericaFL.com"
+                  >Support@MealsAmericaFL.com</a
+                >
+              </li>
+            </ul>
+          </div>
+          <nav class="footer__links">
+            <h2 class="footer__heading">Links</h2>
+            <ul>
+              <li><a href="#about-us">About Us</a></li>
+              <li><a href="#how-it-works">How it works</a></li>
+              <li><a href="#menu">Our menu</a></li>
+              <li><a href="contacts.html">Contact Us</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+      <div class="footer__copyright">
+        <div class="container">
+          © All rights reserved
+          <a href="https://mealsamericafl.com/">MealsAmericaFL.com</a>
+        </div>
+      </div>
+      <img
+        class="footer__decoration"
+        src="assets/images/broccoli.webp"
+        alt=""
+      />
+    </footer>
+    <dialog class="start-modal">
+      <div class="start-modal__body">
+        <button class="start-modal__close" type="button">×</button>
+        <h2 class="start-modal__title">Get Started</h2>
+        <form class="contact-form contact-form--modal">
+          <div class="contact-form__grid">
+            <div class="contact-form__field">
+              <label for="modal-name"
+                >Name <span class="contact-form__required">*</span></label
+              ><input id="modal-name" name="name" type="text" required />
+            </div>
+            <div class="contact-form__field">
+              <label for="modal-organization">Organization</label
+              ><input id="modal-organization" name="organization" type="text" />
+            </div>
+            <div class="contact-form__field">
+              <label for="modal-email">E-mail Address</label
+              ><input id="modal-email" name="email" type="email" />
+            </div>
+            <div class="contact-form__field">
+              <label for="modal-city"
+                >City <span class="contact-form__required">*</span></label
+              ><input id="modal-city" name="city" type="text" required />
+            </div>
+            <div class="contact-form__field">
+              <label for="modal-county"
+                >County <span class="contact-form__required">*</span></label
+              ><input id="modal-county" name="county" type="text" required />
+            </div>
+            <div class="contact-form__field">
+              <label for="modal-zip"
+                >Zip Code <span class="contact-form__required">*</span></label
+              ><input id="modal-zip" name="zip" type="text" required />
+            </div>
+            <div class="contact-form__field">
+              <label for="modal-phone"
+                >Phone Number
+                <span class="contact-form__required">*</span></label
+              ><input id="modal-phone" name="phone" type="tel" required />
+            </div>
+            <div class="contact-form__field">
+              <label for="modal-state"
+                >State <span class="contact-form__required">*</span></label
+              ><input id="modal-state" name="state" type="text" required />
+            </div>
+            <div class="contact-form__field contact-form__field--wide">
+              <label for="modal-needs"
+                >Tell us about your needs
+                <span class="contact-form__required">*</span></label
+              >
+              <select id="modal-needs" name="needs" required>
+                <option value="">—Please choose an option—</option>
+                <option>I'm a current customer needing assistance</option>
+                <option>I'm a new customer needing assistance</option>
+                <option>I'm a caregiver or need meals for myself</option>
+                <option>I'm a case manager needing meals for clients</option>
+                <option>
+                  I represent a healthcare organization needing information for
+                  patients
+                </option>
+              </select>
+            </div>
+          </div>
+          <button
+            class="button button--primary contact-form__submit"
+            type="submit"
+          >
+            Submit
+          </button>
+        </form>
+      </div>
+    </dialog>
+  </body>
+</html>

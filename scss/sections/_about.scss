@@ -1,0 +1,184 @@
+@use "../abstracts/variables" as *;
+.about-us {
+  min-height: 912px;
+  position: relative;
+  display: grid;
+  grid-template-columns: 619px 1fr;
+  gap: 64px;
+  padding-top: 145px;
+  &__content {
+    position: relative;
+    z-index: 1;
+  }
+  &__herb {
+    position: absolute;
+    left: -50px;
+    top: -127px;
+    width: 135px;
+    height: auto;
+    transform: rotate(43deg);
+    z-index: -1;
+    pointer-events: none;
+  }
+  &__description {
+    font-size: 20px;
+    color: $muted;
+    line-height: 32px;
+    min-height: 346px;
+    margin-top: 20px;
+  }
+  &__description p + p {
+    margin-top: 32px;
+  }
+  &__content .button {
+    margin-top: 30px;
+  }
+  &__features {
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px 0;
+    font-size: 18px;
+    font-weight: 500;
+    color: #4f4f4f;
+  }
+  &__features li {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    min-height: 32px;
+  }
+  &__check {
+    flex: 0 0 32px;
+    width: 32px;
+    height: 32px;
+    padding: 4px;
+    background: $green;
+    border-radius: 8px;
+    object-fit: contain;
+  }
+  &__visual {
+    position: relative;
+    width: min(817px, 60vw);
+    height: 653px;
+    margin-top: -24px;
+    isolation: isolate;
+  }
+  &__orbit {
+    position: absolute;
+    top: 4.3%;
+    left: 11.6%;
+    width: 70.7%;
+    aspect-ratio: 1;
+    border: 1px solid #a9c5a1;
+    border-radius: 50%;
+    z-index: 0;
+  }
+  &__leaf {
+    position: absolute;
+    width: 50.7%;
+    top: 25%;
+    left: 57%;
+    transform: rotate(95.37deg);
+    transform-origin: center;
+    z-index: 0;
+    height: auto;
+  }
+  &__plate {
+    position: absolute;
+    z-index: 1;
+    height: auto;
+    object-fit: contain;
+  }
+  &__plate--main {
+    top: 0;
+    left: 21.05%;
+    width: 78.95%;
+  }
+  &__plate--first {
+    top: 6.43%;
+    left: 12.12%;
+    width: 16.9%;
+    clip-path: ellipse(44% 43.5% at 50% 50%);
+    z-index: 2;
+  }
+  &__plate--second {
+    top: 38.13%;
+    left: 0;
+    width: 20.56%;
+    z-index: 2;
+  }
+  &__plate--third {
+    top: 67.84%;
+    left: 8.81%;
+    width: 17.75%;
+    clip-path: ellipse(39% 46% at 46% 47%);
+    z-index: 2;
+  }
+}
+@media (max-width: 1699px) {
+  .about-us {
+    min-height: 760px;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 24px;
+    padding-top: 100px;
+  }
+  .about-us__herb {
+    left: -30px;
+    top: -96px;
+    width: 106px;
+  }
+  .about-us__visual {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 817 / 653;
+    margin-top: 35px;
+  }
+  .about-us__description {
+    font-size: 18px;
+    line-height: 28px;
+    min-height: 0;
+  }
+  .about-us__features {
+    font-size: 16px;
+    margin-top: 32px;
+    gap: 16px;
+  }
+}
+@media (max-width: $tablet) {
+  .about-us {
+    grid-template-columns: 1fr;
+    min-height: 0;
+    padding-top: 85px;
+    padding-bottom: 45px;
+    gap: 30px;
+  }
+  .about-us__visual {
+    width: min(100%, 650px);
+    margin: 0 auto;
+  }
+  .about-us__herb {
+    left: -32px;
+    top: -91px;
+    width: 98px;
+    height: auto;
+  }
+}
+@media (max-width: $mobile) {
+  .about-us__features {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .about-us__description {
+    font-size: 16px;
+    line-height: 26px;
+  }
+  .about-us__description p + p {
+    margin-top: 20px;
+  }
+  .about-us__herb {
+    left: -20px;
+    top: -76px;
+    width: 83px;
+  }
+}

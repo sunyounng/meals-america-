@@ -1,0 +1,231 @@
+@use "../abstracts/variables" as *;
+.nutrition {
+  min-height: 1031px;
+  border-radius: 180px 180px 0 0;
+  background: $green;
+  position: relative;
+  overflow: visible;
+  padding-top: 90px;
+  padding-bottom: 98px;
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(180deg, #05581c00, $green 72%),
+      url("../assets/images/nutrition-background.webp") center top / 100% auto
+        no-repeat;
+    opacity: 0.2;
+    pointer-events: none;
+    border-radius: inherit;
+  }
+  &__inner {
+    position: relative;
+  }
+  &__inner > .section-title {
+    text-align: center;
+    margin-top: 30px;
+  }
+  &__panel {
+    margin-top: 43px;
+    background: $light;
+    border-radius: 50px;
+    padding: 51px 60px 60px;
+  }
+  &__categories {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 50px;
+  }
+  &__category {
+    background: transparent;
+    border: 0;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 114px;
+    color: $green;
+    font-size: 20px;
+    font-weight: 500;
+    border-radius: 12px;
+    transition: background-color 0.2s;
+  }
+  &__category + .nutrition__category::before {
+    content: "";
+    position: absolute;
+    top: 34px;
+    left: -7px;
+    height: 42px;
+    width: 1px;
+    background: #dce8d9;
+  }
+  &__category:hover,
+  &__category--active {
+    background: #e0f0da;
+  }
+  &__category--active span {
+    text-decoration: underline;
+    text-underline-offset: 5px;
+  }
+  &__icon {
+    width: 78px;
+    height: 78px;
+    object-fit: contain;
+    padding: 4px;
+  }
+  &__details {
+    display: grid;
+    grid-template-columns: minmax(0, 660px) minmax(0, 1fr);
+    gap: 25px;
+    align-items: stretch;
+  }
+  &__image {
+    width: 100%;
+    height: 413px;
+    object-fit: cover;
+    border-radius: 30px;
+  }
+  &__content {
+    display: flex;
+    flex-direction: column;
+    padding: 0 0 0 4px;
+  }
+  &__content h3 {
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 32px;
+    margin-bottom: 16px;
+  }
+  &__content ul {
+    list-style: disc;
+    padding-left: 20px;
+    color: #5b5b5b;
+    font-size: 16px;
+    line-height: 34px;
+  }
+  &__actions {
+    display: flex;
+    gap: 28px;
+    margin-top: auto;
+    padding-top: 20px;
+  }
+  &__actions .button {
+    flex: 1 1 0;
+    min-width: 0;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}
+@media (max-width: 1699px) {
+  .nutrition {
+    min-height: 0;
+    border-radius: 110px 110px 0 0;
+    padding-top: 75px;
+    padding-bottom: 75px;
+  }
+  .nutrition__panel {
+    padding: 40px;
+    margin-top: 40px;
+  }
+  .nutrition__details {
+    grid-template-columns: 1fr 1fr;
+  }
+  .nutrition__actions {
+    gap: 12px;
+  }
+  .nutrition__actions .button {
+    font-size: 14px;
+  }
+}
+@media (max-width: $tablet) {
+  .nutrition {
+    border-radius: 70px 70px 0 0;
+    padding-top: 55px;
+    padding-bottom: 55px;
+  }
+  .nutrition__panel {
+    padding: 28px;
+    border-radius: 30px;
+  }
+  .nutrition__categories {
+    grid-template-columns: repeat(3, 1fr);
+    margin-bottom: 25px;
+  }
+  .nutrition__category + .nutrition__category::before {
+    display: none;
+  }
+  .nutrition__details {
+    grid-template-columns: 1fr;
+  }
+  .nutrition__image {
+    height: auto;
+    aspect-ratio: 660 / 413;
+  }
+  .nutrition__actions {
+    margin-top: 20px;
+  }
+}
+@media (max-width: $mobile) {
+  .nutrition__panel {
+    padding: 16px;
+  }
+  .nutrition__category {
+    font-size: 13px;
+    overflow-wrap: anywhere;
+    min-height: 85px;
+    gap: 6px;
+  }
+  .nutrition__icon {
+    width: 48px;
+    height: 48px;
+  }
+  .nutrition__content ul {
+    line-height: 26px;
+  }
+  .nutrition__actions {
+    flex-wrap: wrap;
+  }
+  .nutrition__actions .button {
+    flex-basis: 120px;
+  }
+}
+
+main {
+  overflow: hidden;
+}
+.nutrition__lettuce {
+  position: absolute;
+  width: 540px;
+  height: auto;
+  max-width: none;
+  right: -205px;
+  top: -90px;
+  transform: rotate(-90deg);
+  z-index: 3;
+  pointer-events: none;
+}
+@media (max-width: 1699px) {
+  .nutrition__lettuce {
+    width: 380px;
+    right: -145px;
+    top: -70px;
+  }
+}
+@media (max-width: 900px) {
+  .nutrition__lettuce {
+    width: 180px;
+    right: -85px;
+    top: -40px;
+  }
+}
+@media (max-width: 600px) {
+  .nutrition__lettuce {
+    width: 105px;
+    right: -55px;
+    top: -22px;
+  }
+}

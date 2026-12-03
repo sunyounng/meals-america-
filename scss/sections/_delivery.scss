@@ -1,0 +1,184 @@
+@use "../abstracts/variables" as *;
+.delivery {
+  min-height: 566px;
+  background: #171718 url("../assets/images/delivery-banner.webp") center /
+    cover no-repeat;
+  color: $white;
+  &__inner {
+    min-height: inherit;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-end;
+    padding-top: 164px;
+  }
+  &__content {
+    width: 558px;
+  }
+  &__content h2 {
+    font-size: 54px;
+    font-weight: 700;
+    line-height: 56px;
+  }
+  &__accent {
+    color: #77c45e;
+  }
+  &__content .button {
+    width: 270px;
+    margin-top: 50px;
+  }
+}
+.serve {
+  min-height: 859px;
+  padding-top: 134px;
+  padding-bottom: 160px;
+  overflow: hidden;
+  &__inner {
+    position: relative;
+    min-height: 565px;
+    background: $light;
+    border-radius: 30px;
+    padding: 84px 130px;
+  }
+  &__content {
+    position: relative;
+    z-index: 1;
+    max-width: 526px;
+  }
+  &__content .section-title {
+    margin-top: 17px;
+  }
+  &__description {
+    color: #828282;
+    line-height: 24px;
+    margin-top: 23px;
+    min-height: 95px;
+  }
+  &__contacts {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    margin-top: 30px;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 28px;
+  }
+  &__contacts > div {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  &__contacts a {
+    white-space: nowrap;
+  }
+  &__icon {
+    width: 36px;
+    height: 36px;
+    flex: 0 0 36px;
+    object-fit: contain;
+  }
+  &__content .button {
+    margin-top: 40px;
+  }
+  &__van {
+    position: absolute;
+    top: 33px;
+    left: 663px;
+    width: 953px;
+    height: 500px;
+    max-width: none;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+  }
+}
+@media (max-width: 1699px) {
+  .delivery {
+    min-height: 440px;
+  }
+  .delivery__inner {
+    align-items: center;
+    padding-top: 0;
+  }
+  .delivery__content {
+    width: 48%;
+  }
+  .delivery__content h2 {
+    font-size: 44px;
+    line-height: 1.12;
+  }
+  .serve {
+    min-height: 0;
+    padding-top: 90px;
+    padding-bottom: 90px;
+  }
+  .serve__inner {
+    min-height: 500px;
+    padding: 65px;
+  }
+  .serve__content {
+    max-width: 49%;
+  }
+  .serve__van {
+    width: 72%;
+    height: auto;
+    top: 70px;
+    left: 48%;
+  }
+  .serve__contacts {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+}
+@media (max-width: $tablet) {
+  .delivery {
+    min-height: 360px;
+    background-position: left center;
+  }
+  .delivery__inner {
+    justify-content: center;
+    align-items: center;
+  }
+  .delivery__content {
+    width: 100%;
+    max-width: 480px;
+    background: #0008;
+    padding: 25px;
+    border-radius: 16px;
+  }
+  .delivery__content h2 {
+    font-size: 36px;
+  }
+  .delivery__content .button {
+    margin-top: 25px;
+  }
+  .serve {
+    padding-top: 55px;
+    padding-bottom: 55px;
+  }
+  .serve__inner {
+    min-height: 0;
+    padding: 35px;
+  }
+  .serve__content {
+    max-width: none;
+  }
+  .serve__van {
+    position: static;
+    width: 100%;
+    height: auto;
+    margin: 30px auto 0;
+  }
+}
+@media (max-width: $mobile) {
+  .serve__inner {
+    padding: 24px;
+  }
+  .delivery__content h2 {
+    font-size: 30px;
+  }
+  .delivery__content .button {
+    width: auto;
+  }
+  .serve__contacts {
+    font-size: 16px;
+  }
+}

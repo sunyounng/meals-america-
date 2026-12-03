@@ -1,0 +1,60 @@
+@use "../abstracts/variables" as *;
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 72px;
+  min-width: 200px;
+  padding: 12px 30px;
+  border: 2px solid $green;
+  border-radius: 80px;
+  font-size: 18px;
+  font-weight: 700;
+  text-transform: uppercase;
+  line-height: 1.2;
+  text-align: center;
+  transition:
+    background-color 0.2s,
+    color 0.2s,
+    border-color 0.2s;
+  &--primary {
+    background: $green;
+    color: $white;
+  }
+  &--primary:hover {
+    background: #347d38;
+    border-color: #347d38;
+  }
+  &--outline {
+    background: transparent;
+    color: $green;
+  }
+  &--outline:hover {
+    background: $green;
+    color: $white;
+  }
+  &--bright {
+    background: #77c45e;
+    color: $white;
+    border-color: #77c45e;
+  }
+  &--bright:hover {
+    background: #118b34;
+    border-color: #118b34;
+  }
+  &--small {
+    min-height: 64px;
+    font-size: 16px;
+    font-weight: 500;
+    text-transform: none;
+    border-width: 1px;
+  }
+}
+@media (max-width: $mobile) {
+  .button {
+    min-height: 52px;
+    min-width: 0;
+    padding: 12px 20px;
+    font-size: 14px;
+  }
+}

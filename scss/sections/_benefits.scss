@@ -1,0 +1,103 @@
+@use "../abstracts/variables" as *;
+.why-choose-us {
+  min-height: 864px;
+  display: grid;
+  grid-template-columns: 698px 1fr;
+  gap: 84px;
+  &__visual {
+    position: relative;
+    width: 100%;
+    height: 714px;
+  }
+  &__greens {
+    position: absolute;
+    z-index: 1;
+    pointer-events: none;
+    width: 25%;
+    height: auto;
+    left: 57%;
+    top: 4%;
+    transform: rotate(32deg);
+    object-fit: contain;
+  }
+  &__photo {
+    position: absolute;
+    border-radius: 6px;
+    object-fit: cover;
+    z-index: 2;
+  }
+  &__photo--first {
+    width: 60.75%;
+    height: 73.25%;
+    left: 0;
+    top: 13.72%;
+  }
+  &__photo--second {
+    width: 55.16%;
+    height: 72.27%;
+    left: 44.84%;
+    top: 27.73%;
+  }
+  &__content {
+    padding-top: 101px;
+  }
+  &__content .section-title {
+    margin-top: 17px;
+  }
+  &__description {
+    color: #828282;
+    max-width: 526px;
+    line-height: 24px;
+    margin-top: 23px;
+    min-height: 95px;
+  }
+  &__list {
+    margin-top: 30px;
+    display: grid;
+    gap: 15px;
+  }
+}
+@media (max-width: 1699px) {
+  .why-choose-us {
+    min-height: 740px;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    gap: 48px;
+    padding-bottom: 70px;
+  }
+  .why-choose-us__visual {
+    height: auto;
+    aspect-ratio: 698 / 714;
+  }
+  .why-choose-us__content {
+    padding-top: 45px;
+  }
+}
+@media (max-width: $tablet) {
+  .why-choose-us {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    min-height: 0;
+    padding-top: 35px;
+    padding-bottom: 70px;
+  }
+  .why-choose-us__content {
+    grid-row: 1;
+    padding-top: 0;
+  }
+  .why-choose-us__visual {
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .why-choose-us__list {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: $mobile) {
+  .why-choose-us__list {
+    grid-template-columns: 1fr;
+  }
+  .benefit-card {
+    width: 100%;
+  }
+}

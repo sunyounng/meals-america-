@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Meals America provides healthy home-delivered meals for eligible adults."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=Miniver&display=swap"
+      rel="stylesheet"
+    />
+    <title>Contacts | Meals America</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+  <body class="page--contacts">
+    <header class="header header--contacts">
+      <div class="container header__inner">
+        <a class="header__logo" href="index.html"
+          ><img
+            class="logo"
+            src="assets/icons/logo.svg"
+            alt="Meals America — Free Meals For Eligible Adults"
+            width="48"
+            height="48"
+        /></a>
+        <nav class="header__nav" id="main-navigation">
+          <ul class="header__list">
+            <li>
+              <a class="header__link" href="index.html#about-us">About Us</a>
+            </li>
+            <li class="header__dropdown">
+              <button class="header__link header__toggle" type="button">
+                How It Works
+                <img
+                  class="header__arrow"
+                  src="assets/icons/arrow.svg"
+                  alt=""
+                  width="48"
+                  height="48"
+                />
+              </button>
+              <ul class="header__submenu" id="how-menu">
+                <li><a href="index.html#how-it-works">Our benefits</a></li>
+                <li><a href="index.html#who-we-serve">Who We Serve?</a></li>
+                <li>
+                  <button
+                    type="button"
+                    class="header__submenu-button js-get-started"
+                  >
+                    Get Started
+                  </button>
+                </li>
+              </ul>
+            </li>
+            <li><a class="header__link" href="index.html#menu">Menu</a></li>
+            <li>
+              <a class="header__link header__link--current" href="#contacts"
+                >Contact</a
+              >
+            </li>
+          </ul>
+        </nav>
+        <button
+          type="button"
+          class="button button--primary header__cta js-get-started"
+        >
+          Get Started
+        </button>
+        <button class="header__burger" type="button">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+    <main class="contacts" id="contacts">
+      <section class="contacts__info container">
+        <h1 class="section-title" id="contacts-title">Contacts</h1>
+        <address class="contacts__address">
+          <div class="contacts__location">
+            <img
+              class="contacts__icon"
+              src="assets/icons/location.svg"
+              alt=""
+              width="48"
+              height="48"
+            /><span>1733 Benbow Ct, Ste 3, Apopka, FL, 32703</span>
+          </div>
+          <div class="contacts__channels">
+            <div>
+              <img
+                class="contacts__icon"
+                src="assets/icons/phone.svg"
+                alt=""
+                width="48"
+                height="48"
+              /><a href="tel:+17866005909">(786) 600-59-09</a>
+            </div>
+            <div>
+              <img
+                class="contacts__icon"
+                src="assets/icons/mail.svg"
+                alt=""
+                width="48"
+                height="48"
+              /><a href="mailto:Support@MealsAmericaFL.com"
+                >Support@MealsAmericaFL.com</a
+              >
+            </div>
+          </div>
+          <div class="contacts__hours">
+            <img
+              class="contacts__icon"
+              src="assets/icons/clock.svg"
+              alt=""
+              width="48"
+              height="48"
+            /><span>Monday - Friday<br />9:00 AM - 5:00 PM</span>
+          </div>
+        </address>
+      </section>
+      <section class="contacts__form-section" id="get-started">
+        <h2 class="section-title" id="form-title">Get started</h2>
+        <p class="contacts__intro">
+          Please complete the form below. Due to current high demand, we will do
+          our best to reply back to you within 48 business hours.
+        </p>
+        <form class="contact-form">
+          <div class="contact-form__grid">
+            <div class="contact-form__field">
+              <label for="name"
+                >Name <span class="contact-form__required">*</span></label
+              ><input id="name" name="name" type="text" required />
+            </div>
+            <div class="contact-form__field">
+              <label for="organization">Organization</label
+              ><input id="organization" name="organization" type="text" />
+            </div>
+            <div class="contact-form__field">
+              <label for="phone"
+                >Phone Number
+                <span class="contact-form__required">*</span></label
+              ><input id="phone" name="phone" type="tel" required />
+            </div>
+            <div class="contact-form__field">
+              <label for="email">E-mail Address</label
+              ><input id="email" name="email" type="email" />
+            </div>
+            <div class="contact-form__field">
+              <label for="city"
+                >City <span class="contact-form__required">*</span></label
+              ><input id="city" name="city" type="text" required />
+            </div>
+            <div class="contact-form__field">
+              <label for="state"
+                >State <span class="contact-form__required">*</span></label
+              ><input id="state" name="state" type="text" required />
+            </div>
+            <div class="contact-form__field">
+              <label for="county"
+                >County <span class="contact-form__required">*</span></label
+              ><input id="county" name="county" type="text" required />
+            </div>
+            <div class="contact-form__field">
+              <label for="zip"
+                >Zip Code <span class="contact-form__required">*</span></label
+              ><input id="zip" name="zip" type="text" required />
+            </div>
+            <div class="contact-form__field">
+              <label for="needs"
+                >Tell us about your needs
+                <span class="contact-form__required">*</span></label
+              ><select name="needs" id="needs" required>
+                <option value="" selected disabled></option>
+                <option>AAA &amp; State Governments</option>
+                <option>Case Managers</option>
+                <option>Individuals &amp; Caregivers</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="contact-form__field contact-form__field--wide">
+              <label for="comments">Provide any additional comments</label
+              ><textarea id="comments" name="comments" rows="4"></textarea>
+            </div>
+          </div>
+          <button
+            class="button button--primary contact-form__submit"
+            type="submit"
+          >
+            Submit
+          </button>
+        </form>
+      </section>
+    </main>
+    <footer class="footer footer--contacts">
+      <div class="footer__body">
+        <div class="container footer__inner">
+          <div class="footer__brand">
+            <img
+              class="logo"
+              src="assets/icons/logo.svg"
+              alt="Meals America — Free Meals For Eligible Adults"
+              width="48"
+              height="48"
+            />
+            <p>
+              All rights reserved MealsAmericaFL.com is based in the Florida
+              area and provides home-delivered meals to consumers across ALL
+              sixty seven counties in Florida.
+            </p>
+          </div>
+          <div class="footer__contact">
+            <h2 class="footer__heading">Contact info</h2>
+            <ul class="contact-list">
+              <li>
+                <img
+                  class="contact-list__icon"
+                  src="assets/icons/location.svg"
+                  alt=""
+                  width="48"
+                  height="48"
+                /><span>1733 Benbow Ct, Ste 3,<br />Apopka, FL, 32703</span>
+              </li>
+              <li>
+                <img
+                  class="contact-list__icon"
+                  src="assets/icons/phone.svg"
+                  alt=""
+                  width="48"
+                  height="48"
+                /><a href="tel:+17866005909">(786) 600-59-09</a>
+              </li>
+              <li>
+                <img
+                  class="contact-list__icon"
+                  src="assets/icons/mail.svg"
+                  alt=""
+                  width="48"
+                  height="48"
+                /><a href="mailto:Support@MealsAmericaFL.com"
+                  >Support@MealsAmericaFL.com</a
+                >
+              </li>
+            </ul>
+          </div>
+          <nav class="footer__links">
+            <h2 class="footer__heading">Links</h2>
+            <ul>
+              <li><a href="index.html#about-us">About Us</a></li>
+              <li><a href="index.html#how-it-works">How it works</a></li>
+              <li><a href="index.html#menu">Our menu</a></li>
+              <li><a href="#contacts">Contact Us</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+      <div class="footer__copyright">
+        <div class="container">
+          © All rights reserved
+          <a href="https://mealsamericafl.com/">MealsAmericaFL.com</a>
+        </div>
+      </div>
+
+      <img
+        class="footer__decoration"
+        src="assets/images/broccoli.webp"
+        alt=""
+      />
+    </footer>
+    <dialog class="start-modal">
+      <div class="start-modal__body">
+        <button class="start-modal__close" type="button">×</button>
+        <h2 class="start-modal__title">Get Started</h2>
+        <form class="contact-form contact-form--modal">
+          <div class="contact-form__grid">
+            <div class="contact-form__field">
+              <label for="modal-name"
+                >Name <span class="contact-form__required">*</span></label
+              ><input id="modal-name" name="name" type="text" required />
+            </div>
+            <div class="contact-form__field">
+              <label for="modal-organization">Organization</label
+              ><input id="modal-organization" name="organization" type="text" />
+            </div>
+            <div class="contact-form__field">
+              <label for="modal-email">E-mail Address</label
+              ><input id="modal-email" name="email" type="email" />
+            </div>
+            <div class="contact-form__field">
+              <label for="modal-city"
+                >City <span class="contact-form__required">*</span></label
+              ><input id="modal-city" name="city" type="text" required />
+            </div>
+            <div class="contact-form__field">
+              <label for="modal-county"
+                >County <span class="contact-form__required">*</span></label
+              ><input id="modal-county" name="county" type="text" required />
+            </div>
+            <div class="contact-form__field">
+              <label for="modal-zip"
+                >Zip Code <span class="contact-form__required">*</span></label
+              ><input id="modal-zip" name="zip" type="text" required />
+            </div>
+            <div class="contact-form__field">
+              <label for="modal-phone"
+                >Phone Number
+                <span class="contact-form__required">*</span></label
+              ><input id="modal-phone" name="phone" type="tel" required />
+            </div>
+            <div class="contact-form__field">
+              <label for="modal-state"
+                >State <span class="contact-form__required">*</span></label
+              ><input id="modal-state" name="state" type="text" required />
+            </div>
+            <div class="contact-form__field contact-form__field--wide">
+              <label for="modal-needs"
+                >Tell us about your needs
+                <span class="contact-form__required">*</span></label
+              >
+              <select id="modal-needs" name="needs" required>
+                <option value="">—Please choose an option—</option>
+                <option>I'm a current customer needing assistance</option>
+                <option>I'm a new customer needing assistance</option>
+                <option>I'm a caregiver or need meals for myself</option>
+                <option>I'm a case manager needing meals for clients</option>
+                <option>
+                  I represent a healthcare organization needing information for
+                  patients
+                </option>
+              </select>
+            </div>
+          </div>
+          <button
+            class="button button--primary contact-form__submit"
+            type="submit"
+          >
+            Submit
+          </button>
+        </form>
+      </div>
+    </dialog>
+  </body>
+</html>

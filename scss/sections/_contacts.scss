@@ -1,0 +1,205 @@
+@use "../abstracts/variables" as *;
+.contacts {
+  min-height: 1318px;
+  &__info {
+    padding-top: 83px;
+  }
+  &__info > .section-title,
+  &__form-section > .section-title {
+    text-align: center;
+    font-weight: 700;
+  }
+  &__address {
+    display: grid;
+    grid-template-columns: 334px 314px 293px;
+    justify-content: space-between;
+    gap: 30px;
+    font-style: normal;
+    font-family: Jost, "Trebuchet MS", Arial, sans-serif;
+    font-size: 22px;
+    line-height: 30px;
+    margin-top: 53px;
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+  &__address > div,
+  &__channels > div {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  &__channels {
+    flex-direction: column;
+    gap: 25px;
+    align-items: center;
+  }
+  &__channels > div {
+    align-self: center;
+  }
+  &__icon {
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
+    object-fit: contain;
+  }
+  &__hours {
+    line-height: 28px;
+  }
+  &__form-section {
+    width: min(calc(100% - 64px), 1420px);
+    margin-left: max(32px, calc((100% - 1340px) / 2));
+    margin-top: 113px;
+  }
+  &__intro {
+    max-width: 669px;
+    color: #757575;
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 24px;
+    text-align: center;
+    margin: 24px auto 43px;
+  }
+}
+.contact-form {
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 35px 35px;
+  }
+  &__field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+  }
+  &__field label {
+    color: #757575;
+    font:
+      15px/16px "Jost",
+      "Trebuchet MS",
+      Arial,
+      sans-serif;
+  }
+  &__field input,
+  &__field select,
+  &__field textarea {
+    background: $white;
+    border: 1px solid #dedede;
+    border-radius: 10px;
+    min-height: 80px;
+    padding: 16px 20px;
+    color: $dark;
+    width: 100%;
+  }
+  &__field input:hover,
+  &__field select:hover,
+  &__field textarea:hover {
+    border-color: #a9c5a1;
+  }
+  &__field input:focus,
+  &__field select:focus,
+  &__field textarea:focus {
+    border-color: $green;
+    outline: 2px solid #a9ddb7;
+    outline-offset: 1px;
+  }
+  &__field--wide {
+    grid-column: 1 / -1;
+    margin-top: 5px;
+  }
+  &__field textarea {
+    min-height: 150px;
+    resize: vertical;
+  }
+  &__submit {
+    margin-top: 30px;
+    min-height: 55px;
+    font-size: 16px;
+  }
+}
+@media (max-width: 1699px) {
+  .contacts__form-section {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .contacts {
+    min-height: 0;
+    padding-bottom: 70px;
+  }
+  .contacts__address {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    font-size: 19px;
+    padding: 0;
+  }
+}
+@media (max-width: $tablet) {
+  .contacts__info {
+    padding-top: 45px;
+  }
+  .contacts__address {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    margin-top: 30px;
+  }
+  .contacts__channels {
+    align-items: flex-start;
+    gap: 18px;
+  }
+  .contacts__channels > div {
+    align-self: flex-start;
+  }
+  .contacts__form-section {
+    width: calc(100% - 40px);
+    margin-top: 60px;
+  }
+  .contact-form__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+  .contact-form__field input,
+  .contact-form__field select {
+    min-height: 58px;
+  }
+}
+@media (max-width: $mobile) {
+  .contacts__form-section {
+    width: calc(100% - 32px);
+  }
+  .contact-form__grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .contacts__intro {
+    font-size: 16px;
+    margin-bottom: 30px;
+  }
+  .contacts__address {
+    font-size: 17px;
+  }
+  .contact-form__field--wide {
+    margin: 0;
+  }
+}
+
+@media (min-width: 1700px) {
+  .contacts__form-section > .section-title,
+  .contacts__intro {
+    position: relative;
+    left: -40px;
+  }
+}
+
+.contacts .contact-form__field label {
+  font-size: 14px;
+}
+.contacts .contact-form__field input,
+.contacts .contact-form__field select,
+.contacts .contact-form__field textarea {
+  font-size: 15px;
+}
+@media (min-width: 901px) {
+  .contacts__info > .section-title,
+  .contacts__form-section > .section-title {
+    font-size: 46px;
+  }
+}

@@ -1,0 +1,215 @@
+@use "../abstracts/variables" as *;
+.header {
+  position: relative;
+  z-index: 5;
+  &__inner {
+    height: 128px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+  }
+  &__logo {
+    flex: 0 0 295px;
+  }
+  &__list {
+    display: flex;
+    align-items: center;
+    gap: 52px;
+  }
+  &__link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+    padding: 8px 0;
+    border: 0;
+    background: transparent;
+    color: $dark;
+    font-family: "Jost", "Century Gothic", "Trebuchet MS", Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    transition: color 0.2s;
+  }
+  &__link:hover,
+  &__link--current {
+    color: $green;
+  }
+  &__arrow {
+    width: 18px;
+    height: 18px;
+    flex: 0 0 18px;
+    object-fit: contain;
+    transform: rotate(0deg);
+    transition: transform 0.2s ease;
+    transform-origin: center;
+  }
+  &__dropdown--open .header__arrow {
+    transform: rotate(180deg);
+  }
+  &__dropdown {
+    position: relative;
+  }
+  &__submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: -16px;
+    min-width: 220px;
+    background: $white;
+    border: 1px solid #dfe8df;
+    border-radius: 10px;
+    padding: 12px;
+    box-shadow: 0 8px 24px #0001;
+  }
+  &__submenu a {
+    display: block;
+    padding: 8px;
+    border-radius: 6px;
+    white-space: nowrap;
+  }
+  &__submenu a:hover {
+    background: #e0f0da;
+    color: $green;
+  }
+  &__dropdown--open .header__submenu {
+    display: block;
+  }
+  &__cta {
+    min-height: 55px;
+    min-width: 200px;
+    font-size: 16px;
+  }
+  &__cta--in-menu {
+    margin: 18px 0 0;
+    width: min(100%, 240px);
+  }
+  &__burger {
+    display: none;
+    background: transparent;
+    border: 0;
+    width: 42px;
+    height: 42px;
+    padding: 7px;
+  }
+  &__burger span {
+    display: block;
+    height: 2px;
+    margin: 5px 0;
+    background: $green;
+  }
+  &--contacts .header__inner {
+    width: min(calc(100% - 64px), 1523px);
+    height: 138px;
+  }
+  &--contacts .header__link {
+    font-family: Jost, "Trebuchet MS", Arial, sans-serif;
+    font-size: 16px;
+  }
+  &--contacts .header__list {
+    gap: 40px;
+  }
+}
+.logo {
+  width: 295px;
+  height: 68px;
+  object-fit: contain;
+}
+
+@media (max-width: 1200px) {
+  .header__list,
+  .header--contacts .header__list {
+    gap: 20px;
+  }
+  .header__logo {
+    flex-basis: 240px;
+  }
+  .header__cta {
+    min-width: 160px;
+  }
+}
+@media (max-width: $tablet) {
+  .header__inner,
+  .header--contacts .header__inner {
+    height: 92px;
+    gap: 16px;
+    width: calc(100% - 40px);
+  }
+  .header__nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    padding: 20px;
+    background: $white;
+    box-shadow: 0 12px 20px #0001;
+  }
+  .header__nav--open {
+    display: block;
+  }
+  .header__list,
+  .header--contacts .header__list {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+  .header__submenu {
+    position: static;
+    box-shadow: none;
+  }
+  .header__burger {
+    display: block;
+    flex-shrink: 0;
+  }
+  .header__cta:not(.header__cta--in-menu) {
+    margin-left: auto;
+  }
+}
+@media (max-width: 700px) {
+  .header__logo {
+    flex: 0 1 240px;
+    min-width: 0;
+  }
+  .header__burger {
+    margin-left: auto;
+  }
+  .header__inner > .header__cta {
+    display: none;
+  }
+}
+@media (max-width: $mobile) {
+  .header__inner,
+  .header--contacts .header__inner {
+    height: 76px;
+    gap: 8px;
+    width: calc(100% - 32px);
+  }
+  .header__logo {
+    flex: 0 1 220px;
+    min-width: 0;
+  }
+  .header__cta--in-menu {
+    min-height: 46px;
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+  .logo {
+    height: auto;
+  }
+  .header__burger {
+    width: 34px;
+    padding: 4px;
+  }
+}
+
+@media (min-width: 1700px) {
+  .header__inner {
+    display: grid;
+    grid-template-columns: 390px 1fr 200px;
+    gap: 30px;
+  }
+  .header--contacts .header__inner {
+    grid-template-columns: 502px 1fr 200px;
+  }
+}
