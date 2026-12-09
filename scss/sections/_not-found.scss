@@ -1,0 +1,144 @@
+@use '../abstracts/variables' as *;
+
+.not-found-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.not-found-header {
+  flex: 0 0 auto;
+}
+
+.not-found {
+  flex: 1 0 auto;
+  display: flex;
+  align-items: center;
+  background: radial-gradient(circle at center, #f8fff5 0, #fafafa 68%);
+}
+
+.not-found__inner {
+  max-width: 800px;
+  text-align: center;
+  padding-top: 70px;
+  padding-bottom: 90px;
+}
+
+.not-found__code {
+  color: #e5ecdf;
+  font-size: 220px;
+  font-weight: 700;
+  line-height: .82;
+  letter-spacing: -8px;
+  margin-bottom: 24px;
+}
+
+.not-found__eyebrow {
+  justify-content: center;
+}
+
+.not-found__title {
+  color: $dark;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.15;
+  margin-top: 12px;
+}
+
+.not-found__description {
+  max-width: 560px;
+  color: $muted;
+  font-size: 18px;
+  line-height: 1.6;
+  margin-top: 20px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.not-found__actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 34px;
+}
+
+.not-found__actions .button + .button {
+  margin-left: 16px;
+}
+
+.not-found__text-link {
+  display: inline-block;
+  color: $green;
+  text-decoration: underline;
+  margin-top: 28px;
+}
+
+.not-found__text-link:hover {
+  color: #347d38;
+}
+
+.not-found-footer {
+  flex: 0 0 auto;
+}
+
+.not-found-footer .footer__copyright {
+  text-align: center;
+}
+
+.not-found-footer .footer__copyright a {
+  text-decoration: underline;
+}
+
+@media (max-width: $tablet) {
+  .not-found__inner {
+    padding-top: 60px;
+    padding-bottom: 70px;
+  }
+
+  .not-found__code {
+    font-size: 180px;
+  }
+
+  .not-found__title {
+    font-size: 40px;
+  }
+}
+
+@media (max-width: $mobile) {
+  .not-found__inner {
+    padding-top: 48px;
+    padding-bottom: 55px;
+  }
+
+  .not-found__code {
+    font-size: 120px;
+    letter-spacing: -4px;
+  }
+
+  .not-found__title {
+    font-size: 32px;
+  }
+
+  .not-found__description {
+    font-size: 16px;
+    margin-top: 16px;
+  }
+
+  .not-found__actions {
+    flex-direction: column;
+    align-items: center;
+    margin-top: 25px;
+  }
+
+  .not-found__actions .button {
+    width: min(100%, 280px);
+  }
+
+  .not-found__actions .button + .button {
+    margin-left: 0;
+    margin-top: 12px;
+  }
+
+  .not-found__text-link {
+    margin-top: 20px;
+  }
+}
