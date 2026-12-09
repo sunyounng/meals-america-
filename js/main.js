@@ -224,3 +224,14 @@ needs.addEventListener("invalid", (event) => {
   needsMenu.classList.add("needs-select--invalid");
   needsToggle.focus();
 });
+const broccoli = document.querySelector(".footer__decoration");
+
+if (broccoli) {
+  broccoli.addEventListener("click", () => {
+    broccoli.classList.add("footer__decoration--rolling");
+  });
+
+  broccoli.addEventListener("animationend", () => {
+    broccoli.classList.remove("footer__decoration--rolling");
+  });
+}
