@@ -49,8 +49,7 @@
   }
   &__decoration {
     position: absolute;
-    pointer-events: auto;
-    cursor: pointer;
+    pointer-events: none;
     z-index: 2;
     width: 158px;
     height: auto;
@@ -152,19 +151,5 @@
     font-size: 13px;
     padding-top: 18px;
     padding-bottom: 18px;
-  }
-}
-.footer__decoration--rolling {
-  animation: broccoli-roll 2s ease-in-out;
-}
-
-@keyframes broccoli-roll {
-  0%,
-  100% {
-    transform: translateX(0) rotate(-28deg);
-  }
-
-  50% {
-    transform: translateX(-250px) rotate(-388deg);
   }
 }
