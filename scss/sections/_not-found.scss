@@ -1,4 +1,4 @@
-@use '../abstracts/variables' as *;
+@use "../abstracts/variables" as *;
 
 .not-found-page {
   min-height: 100vh;
@@ -25,10 +25,13 @@
 }
 
 .not-found__code {
+  display: flex;
+  align-items: center;
+  justify-content: center;
   color: #e5ecdf;
   font-size: 220px;
   font-weight: 700;
-  line-height: .82;
+  line-height: 0.82;
   letter-spacing: -8px;
   margin-bottom: 24px;
 }
@@ -141,4 +144,59 @@
   .not-found__text-link {
     margin-top: 20px;
   }
+}
+
+.not-found__broccoli {
+  display: block;
+  width: 170px;
+  flex-shrink: 0;
+  margin-left: 8px;
+  margin-right: 8px;
+}
+
+.not-found__broccoli img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.not-found__broccoli:hover img {
+  animation: broccoli-spin 2s linear infinite;
+}
+
+@keyframes broccoli-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 900px) {
+  .not-found__broccoli {
+    width: 140px;
+  }
+}
+
+@media (max-width: 600px) {
+  .not-found__broccoli {
+    width: 90px;
+    margin-left: 4px;
+    margin-right: 4px;
+  }
+}
+
+.not-found__code {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.not-found__broccoli {
+  margin-left: 0;
+  margin-right: 0;
 }
